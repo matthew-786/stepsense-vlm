@@ -1,0 +1,94 @@
+# StepSense-VLM experiment configuration.
+# Every system listed under `systems` is run by scripts/run_eval.py on the same labeled eval set.
+# Set `enabled: false` to skip one.
+
+paths:
+  eval_dir: data/eval            # images/ + manifest.csv + labels.csv
+  results_dir: results
+
+# Monocular distance rules shared by both detector baselines (see stepsense_vlm/rules.py).
+rules:
+  corridor: [0.30, 0.70]
+  near_bottom: 0.60
+  near_area: 0.08
+  block_span: [0.15, 0.85]
+  very_near_area: 0.45
+
+# Text queries for the open-vocabulary baseline, and which of them count as ground hazards.
+owl_queries: &owl_queries
+  - a pole
+  - a fence
+  - a hole in the ground
+  - a speed bump
+  - stairs
+  - a curb
+  - a person
+  - a car
+  - a bicycle
+  - a tree branch
+  - a sign
+  - a door
+  - a bench
+  - a trash can
+  - a wall
+owl_hazards: &owl_hazards
+  - a hole in the ground
+  - a speed bump
+  - stairs
+  - a curb
+
+systems:
+  # ---- Baselines (discriminative detector + hand-written rules) ----
+  - name: yolo_rules
+    enabled: true
+    type: yolo_rules
+    params: {weights: yolov8n.pt, conf: 0.25}
+
+  - name: owlv2_rules
+    enabled: true
+    type: owl_rules
+    params:
+      model_id: google/owlv2-base-patch16-ensemble
+      threshold: 0.2
+      queries: *owl_queries
+      hazard_labels: *owl_hazards
+
+  # ---- Generative VLM cue planner (Qwen2.5-VL-3B) ----
+  # Ablation 1 (prompt): direct label vs. structured JSON scene description -> cue
+  - name: vlm_direct_hi
+    enabled: true
+    type: vlm
+    params: {model_id: Qwen/Qwen2.5-VL-3B-Instruct, prompt: direct, max_pixels: 802816}   # 1024 x 28 x 28
+
+  - name: vlm_json_hi
+    enabled: true
+    type: vlm
+    params: {model_id: Qwen/Qwen2.5-VL-3B-Instruct, prompt: json, max_pixels: 802816}
+
+  # Ablation 2 (resolution / speed): same JSON prompt at 1/4 the pixel budget (toward Raspberry Pi feasibility)
+  - name: vlm_json_lo
+    enabled: true
+    type: vlm
+    params: {model_id: Qwen/Qwen2.5-VL-3B-Instruct, prompt: json, max_pixels: 200704}    # 256 x 28 x 28
+
+  # Optional: a second, smaller VLM family (~2.2B). Turn on if time allows.
+  - name: smolvlm2_json
+    enabled: false
+    type: vlm
+    params: {model_id: HuggingFaceTB/SmolVLM2-2.2B-Instruct, prompt: json}
+
+# Improvement (no extra GPU run): post-generation decision policies applied to saved VLM JSON outputs.
+# "The VLM perceives, code decides" -- see stepsense_vlm/policy.py. Computed by scripts/analyze.py.
+derived:
+  - {name: vlm_json_hi_policy, from: vlm_json_hi, policy: hazard_names}
+  - {name: vlm_json_lo_policy, from: vlm_json_lo, policy: hazard_names}
+  - {name: vlm_json_hi_policy_side, from: vlm_json_hi, policy: hazard_names+side}
+
+# Config used only by tests / dry runs (no GPU, no downloads).
+mock_systems:
+  - {name: mock_a, enabled: true, type: mock, params: {seed: 1}}
+  - {name: mock_b, enabled: true, type: mock, params: {seed: 2}}
+
+demo:
+  vlm: {model_id: Qwen/Qwen2.5-VL-3B-Instruct, prompt: json, max_pixels: 802816, failsafe: true, policy: hazard_names}
+  baseline: {weights: yolov8n.pt, conf: 0.25}

@@ -1,0 +1,566 @@
+id,file,source,source_class,cue_true,cue_pred,severity,latency_ms,raw
+img_0005,images/img_0005.jpg,dataset,pole,VEER_LEFT,VEER_RIGHT,2,3162.375999992946,"{
+  ""obstacles"": [
+    {
+      ""name"": ""yellow barrier"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""There is a yellow barrier on the left side of the path, indicating an obstacle.""
+}"
+img_0084,images/img_0084.jpg,own,,VEER_LEFT,VEER_RIGHT,2,3386.4117999910377,"{
+  ""obstacles"": [
+    {
+      ""name"": ""green utility box"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""There is an obstacle (green utility box) to the left, and the right side of the path is clear.""
+}"
+img_0000,images/img_0000.jpg,dataset,bump,HAZARD,VEER_LEFT,1,3391.402100009145,"{
+  ""obstacles"": [
+    {
+      ""name"": ""grass"",
+      ""position"": ""right"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""left"",
+  ""cue"": ""VEER_LEFT"",
+  ""reason"": ""An obstacle (grass) is present next to the path ahead, and there is open walkable space to the left.""
+}"
+img_0001,images/img_0001.jpg,dataset,pole,CLEAR,STOP,1,3536.056200013263,"{
+  ""obstacles"": [
+    {
+      ""name"": ""road sign"",
+      ""position"": ""center"",
+      ""distance"": ""mid"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""STOP"",
+  ""reason"": ""The road sign indicates a potential hazard, blocking the path ahead.""
+}"
+img_0004,images/img_0004.jpg,own,,CLEAR,VEER_RIGHT,1,3424.481599999126,"{
+  ""obstacles"": [
+    {
+      ""name"": ""tree"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""An obstacle (tree) is present on the left side of the path.""
+}"
+img_0008,images/img_0008.jpg,dataset,pole,CLEAR,STOP,1,3393.5155000071973,"{
+  ""obstacles"": [
+    {
+      ""name"": ""power lines"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There are power lines on the left side of the path, which could pose a tripping hazard.""
+}"
+img_0011,images/img_0011.jpg,dataset,pole,VEER_RIGHT,STOP,1,3125.4299999854998,"{
+  ""obstacles"": [
+    {
+      ""name"": ""black cylindrical object"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A black cylindrical object is blocking the path ahead, indicating a potential hazard.""
+}"
+img_0013,images/img_0013.jpg,dataset,fence,STOP,VEER_RIGHT,1,3677.9210999957286,"{
+  ""obstacles"": [
+    {
+      ""name"": ""fence"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""An obstacle (fence) is present on the left side of the path, and there is open walkable space to the right.""
+}"
+img_0017,images/img_0017.jpg,dataset,pole,VEER_LEFT,HAZARD,1,3247.914600011427,"{
+  ""obstacles"": [
+    {
+      ""name"": ""rusted pipe"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""A rusted pipe is blocking the path ahead, indicating a potential hazard.""
+}"
+img_0020,images/img_0020.jpg,dataset,fence,VEER_RIGHT,HAZARD,1,3036.909000016749,"{
+  ""obstacles"": [
+    {
+      ""name"": ""metal pole"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""A metal pole is blocking the path ahead, indicating a potential hazard.""
+}"
+img_0022,images/img_0022.jpg,dataset,pole,VEER_RIGHT,STOP,1,3020.928499987349,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bollard"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A bollard is blocking the path ahead, indicating a stop.""
+}"
+img_0025,images/img_0025.jpg,dataset,fence,STOP,HAZARD,1,3609.280200005742,"{
+  ""obstacles"": [
+    {
+      ""name"": ""curb"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is an obstacle (curb) in the path ahead, blocking the way.""
+}"
+img_0026,images/img_0026.jpg,dataset,pole,VEER_LEFT,STOP,1,3533.5798999876715,"{
+  ""obstacles"": [
+    {
+      ""name"": ""fire hydrant"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is an obstacle (fire hydrant) in the path ahead, blocking the way.""
+}"
+img_0027,images/img_0027.jpg,own,,CLEAR,VEER_RIGHT,1,3257.26250000298,"{
+  ""obstacles"": [
+    {
+      ""name"": ""tree"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""An obstacle (tree) is present on the left side of the path.""
+}"
+img_0032,images/img_0032.jpg,own,,CLEAR,STOP,1,4788.053000025684,"{
+  ""obstacles"": [
+    {
+      ""name"": ""green chair"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    },
+    {
+      ""name"": ""green chair"",
+      ""position"": ""right"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There are two green chairs blocking the path, indicating a potential hazard.""
+}"
+img_0033,images/img_0033.jpg,dataset,pole,VEER_LEFT,HAZARD,1,3402.2086999902967,"{
+  ""obstacles"": [
+    {
+      ""name"": ""street light"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""head""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""A street light obstructs the path ahead, indicating a potential hazard.""
+}"
+img_0034,images/img_0034.jpg,dataset,bump,HAZARD,STOP,1,3522.6706999819726,"{
+  ""obstacles"": [
+    {
+      ""name"": ""red and white striped barrier"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""The red and white striped barrier indicates a potential obstruction to the left, blocking the path.""
+}"
+img_0036,images/img_0036.jpg,dataset,pole,VEER_LEFT,STOP,1,3494.9752000102308,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bollard"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A bollard obstructs the path ahead, making it unsafe to proceed without stopping.""
+}"
+img_0038,images/img_0038.jpg,dataset,bump,HAZARD,STOP,1,3036.5711000049487,"{
+  ""obstacles"": [
+    {
+      ""name"": ""barrier"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is an obstacle (barrier) in the path ahead, blocking the way.""
+}"
+img_0043,images/img_0043.jpg,dataset,fence,STOP,VEER_RIGHT,1,3385.152400005609,"{
+  ""obstacles"": [
+    {
+      ""name"": ""fence"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""There is an obstacle (fence) on the left side of the path.""
+}"
+img_0044,images/img_0044.jpg,own,,VEER_RIGHT,HAZARD,1,3347.7152999839745,"{
+  ""obstacles"": [
+    {
+      ""name"": ""flagpole"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""head""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""There is an obstacle (flagpole) in the path ahead.""
+}"
+img_0045,images/img_0045.jpg,dataset,pole,VEER_LEFT,STOP,1,3388.342399994144,"{
+  ""obstacles"": [
+    {
+      ""name"": ""street lamp"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""An obstacle (street lamp) is present in the path ahead.""
+}"
+img_0046,images/img_0046.jpg,own,,CLEAR,VEER_LEFT,1,2958.518500003265,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bench"",
+      ""position"": ""right"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""left"",
+  ""cue"": ""VEER_LEFT"",
+  ""reason"": ""An obstacle (bench) is present to the right of the path.""
+}"
+img_0050,images/img_0050.jpg,dataset,fence,STOP,VEER_RIGHT,1,3222.582099988358,"{
+  ""obstacles"": [
+    {
+      ""name"": ""fence"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""There is an obstacle (fence) on the left side of the path.""
+}"
+img_0051,images/img_0051.jpg,own,,STOP,VEER_RIGHT,1,3591.887200018391,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bollard"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""An obstacle (bollard) is present on the left side of the path, requiring the user to veer right to continue walking safely.""
+}"
+img_0053,images/img_0053.jpg,dataset,pole,VEER_RIGHT,STOP,1,3496.992600004887,"{
+  ""obstacles"": [
+    {
+      ""name"": ""street lamp"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""An obstacle (street lamp) is present in the path ahead, blocking the way.""
+}"
+img_0055,images/img_0055.jpg,dataset,pole,VEER_LEFT,STOP,1,3193.52970001637,"{
+  ""obstacles"": [
+    {
+      ""name"": ""street lamp"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""The street lamp obstructs the path ahead, indicating a stop.""
+}"
+img_0057,images/img_0057.jpg,dataset,fence,STOP,HAZARD,1,3544.5009999966715,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bump"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""There is a bump on the left side of the path, indicating a potential hazard.""
+}"
+img_0058,images/img_0058.jpg,dataset,bump,HAZARD,STOP,1,3263.443600008032,"{
+  ""obstacles"": [
+    {
+      ""name"": ""low concrete barrier"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is a low concrete barrier on the left side of the path, blocking the way forward.""
+}"
+img_0061,images/img_0061.jpg,dataset,pole,VEER_LEFT,HAZARD,1,3533.0755000177305,"{
+  ""obstacles"": [
+    {
+      ""name"": ""curb"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""There is a curb in the path ahead, indicating a potential hazard.""
+}"
+img_0066,images/img_0066.jpg,own,,VEER_RIGHT,STOP,1,2594.016099988949,"{
+  ""obstacles"": [
+    {
+      ""name"": ""stop sign"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A stop sign indicates a potential obstruction ahead.""
+}"
+img_0070,images/img_0070.jpg,own,,CLEAR,VEER_RIGHT,1,2973.015600000508,"{
+  ""obstacles"": [
+    {
+      ""name"": ""tree"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""head""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""An obstacle (tree) is present to the left, requiring the user to veer right to continue walking safely.""
+}"
+img_0072,images/img_0072.jpg,dataset,bump,HAZARD,STOP,1,3258.418100012932,"{
+  ""obstacles"": [
+    {
+      ""name"": ""concrete barrier"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is a concrete barrier on the left side of the path, blocking the way forward.""
+}"
+img_0073,images/img_0073.jpg,dataset,pole,VEER_RIGHT,STOP,1,3456.824900000356,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bollard"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A bollard obstructs the path ahead, making it unsafe to proceed.""
+}"
+img_0077,images/img_0077.jpg,dataset,pole,VEER_LEFT,STOP,1,3201.566000003368,"{
+  ""obstacles"": [
+    {
+      ""name"": ""light pole"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is an obstacle (light pole) in the path ahead, blocking the way.""
+}"
+img_0078,images/img_0078.jpg,dataset,pole,CLEAR,HAZARD,1,3705.011400015792,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bushes"",
+      ""position"": ""left"",
+      ""distance"": ""mid"",
+      ""height"": ""head""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""HAZARD"",
+  ""reason"": ""There are bushes at head height on both sides of the path, indicating a potential hazard.""
+}"
+img_0079,images/img_0079.jpg,own,,CLEAR,VEER_LEFT,1,4299.961999990046,"{
+  ""obstacles"": [
+    {
+      ""name"": ""tree trunk"",
+      ""position"": ""right"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""left"",
+  ""cue"": ""VEER_LEFT"",
+  ""reason"": ""An obstacle (tree trunk) is present to the right, and there is open walkable space to the left.""
+}"
+img_0088,images/img_0088.jpg,own,,VEER_RIGHT,STOP,1,2847.016900021117,"{
+  ""obstacles"": [
+    {
+      ""name"": ""orange barrier"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""An orange barrier is blocking the path ahead.""
+}"
+img_0089,images/img_0089.jpg,dataset,pole,CLEAR,STOP,1,3093.351799994707,"{
+  ""obstacles"": [
+    {
+      ""name"": ""car"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A car is approaching from the center of the road, blocking the path.""
+}"
+img_0092,images/img_0092.jpg,dataset,fence,STOP,HAZARD,1,3538.4256999823265,"{
+  ""obstacles"": [
+    {
+      ""name"": ""curb"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""VEER_RIGHT"",
+  ""reason"": ""There is an obstacle (curb) in the path ahead, and there is open walkable space to the right.""
+}"
+img_0096,images/img_0096.jpg,own,,CLEAR,STOP,1,2951.198499999009,"{
+  ""obstacles"": [
+    {
+      ""name"": ""stop sign"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""A stop sign is blocking the path ahead.""
+}"
+img_0097,images/img_0097.jpg,dataset,pole,VEER_RIGHT,STOP,1,3552.2617000096943,"{
+  ""obstacles"": [
+    {
+      ""name"": ""bollard"",
+      ""position"": ""left"",
+      ""distance"": ""near"",
+      ""height"": ""ground""
+    }
+  ],
+  ""free_side"": ""right"",
+  ""cue"": ""STOP"",
+  ""reason"": ""There is an obstacle (bollard) in the path ahead, blocking the way.""
+}"
+img_0099,images/img_0099.jpg,dataset,pole,VEER_RIGHT,STOP,1,3012.7019999781623,"{
+  ""obstacles"": [
+    {
+      ""name"": ""power pole"",
+      ""position"": ""center"",
+      ""distance"": ""near"",
+      ""height"": ""waist""
+    }
+  ],
+  ""free_side"": ""both"",
+  ""cue"": ""STOP"",
+  ""reason"": ""An obstacle (power pole) is present in the path ahead.""
+}"

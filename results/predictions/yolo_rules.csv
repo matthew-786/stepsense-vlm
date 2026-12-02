@@ -1,0 +1,101 @@
+id,cue,latency_ms,parsed_cue,json_ok,parse_method,n_image_tokens,n_new_tokens,raw,boxes
+img_0000,CLEAR,17.14779998292215,,,,,,no near object in the walking corridor,[]
+img_0001,VEER_RIGHT,40.69950000848621,,,,,,stop sign ahead; more free space on the right,"[[313, 342, 327, 384, ""stop sign"", 0.65]]"
+img_0002,CLEAR,17.21910000196658,,,,,,no near object in the walking corridor,[]
+img_0003,CLEAR,14.000499999383464,,,,,,no near object in the walking corridor,[]
+img_0004,CLEAR,47.78449999867007,,,,,,no near object in the walking corridor,[]
+img_0005,CLEAR,14.893399988068268,,,,,,no near object in the walking corridor,"[[48, 386, 90, 480, ""umbrella"", 0.26]]"
+img_0006,CLEAR,12.439899990567937,,,,,,no near object in the walking corridor,[]
+img_0007,VEER_RIGHT,12.496600014856085,,,,,,car ahead; more free space on the right,"[[0, 0, 287, 120, ""car"", 0.76]]"
+img_0008,CLEAR,12.072599987732247,,,,,,no near object in the walking corridor,[]
+img_0009,STOP,14.000800001667812,,,,,,obstacles span the whole path,"[[3, 6, 566, 231, ""train"", 0.36], [6, 5, 565, 233, ""bus"", 0.26]]"
+img_0010,CLEAR,19.410999986575916,,,,,,no near object in the walking corridor,[]
+img_0011,CLEAR,13.875900011043996,,,,,,no near object in the walking corridor,"[[0, 0, 134, 219, ""car"", 0.83]]"
+img_0012,CLEAR,12.088999996194616,,,,,,no near object in the walking corridor,[]
+img_0013,CLEAR,12.234099995112047,,,,,,no near object in the walking corridor,[]
+img_0014,VEER_LEFT,59.26249999902211,,,,,,person ahead; more free space on the left,"[[283, 149, 315, 226, ""person"", 0.82], [330, 151, 364, 233, ""person"", 0.79], [264, 173, 293, 260, ""person"", 0.72], [248, 150, 280, 222, ""person"", 0.64]]"
+img_0015,CLEAR,13.1239999900572,,,,,,no near object in the walking corridor,[]
+img_0016,CLEAR,12.76700000744313,,,,,,no near object in the walking corridor,[]
+img_0017,CLEAR,26.145200012251735,,,,,,no near object in the walking corridor,[]
+img_0018,CLEAR,17.126799997640774,,,,,,no near object in the walking corridor,[]
+img_0019,CLEAR,13.862899999367073,,,,,,no near object in the walking corridor,[]
+img_0020,CLEAR,12.646099989069626,,,,,,no near object in the walking corridor,[]
+img_0021,CLEAR,12.904499977594241,,,,,,no near object in the walking corridor,[]
+img_0022,VEER_LEFT,13.46469999407418,,,,,,toilet ahead; more free space on the left,"[[185, 114, 459, 547, ""toilet"", 0.83]]"
+img_0023,CLEAR,14.01159999659285,,,,,,no near object in the walking corridor,[]
+img_0024,CLEAR,15.837600018130615,,,,,,no near object in the walking corridor,[]
+img_0025,STOP,12.639900000067428,,,,,,bench fills the view (very close),"[[1, 41, 636, 567, ""bench"", 0.34]]"
+img_0026,CLEAR,13.220799999544397,,,,,,no near object in the walking corridor,"[[14, 19, 101, 217, ""fire hydrant"", 0.89]]"
+img_0027,CLEAR,50.32539999228902,,,,,,no near object in the walking corridor,"[[415, 259, 435, 292, ""person"", 0.31]]"
+img_0028,CLEAR,12.738300021737814,,,,,,no near object in the walking corridor,[]
+img_0029,CLEAR,16.889799997443333,,,,,,no near object in the walking corridor,[]
+img_0030,CLEAR,12.695000012172386,,,,,,no near object in the walking corridor,[]
+img_0031,CLEAR,11.708500009262934,,,,,,no near object in the walking corridor,[]
+img_0032,VEER_LEFT,64.44039999041706,,,,,,chair ahead; more free space on the left,"[[934, 308, 1019, 443, ""chair"", 0.85], [1005, 340, 1248, 501, ""dining table"", 0.76], [149, 346, 245, 507, ""chair"", 0.61], [56, 345, 248, 507, ""chair"", 0.4], [1156, 334, 1250, 501, ""chair"", 0.4], [1207, 332, 1249, 387, ""chair"", 0.28], [773, 266, 810, 335, ""chair"", 0.27]]"
+img_0033,CLEAR,14.022199989994988,,,,,,no near object in the walking corridor,[]
+img_0034,CLEAR,19.441299984464422,,,,,,no near object in the walking corridor,[]
+img_0035,VEER_RIGHT,12.420799990650266,,,,,,donut ahead; more free space on the right,"[[20, 374, 175, 463, ""cake"", 0.41], [20, 374, 175, 464, ""donut"", 0.33]]"
+img_0036,CLEAR,10.842699994100258,,,,,,no near object in the walking corridor,[]
+img_0037,CLEAR,16.492499999003485,,,,,,no near object in the walking corridor,"[[25, 295, 57, 322, ""car"", 0.35]]"
+img_0038,CLEAR,9.459900000365451,,,,,,no near object in the walking corridor,[]
+img_0039,CLEAR,10.784799989778548,,,,,,no near object in the walking corridor,[]
+img_0040,CLEAR,9.720199974253774,,,,,,no near object in the walking corridor,"[[273, 0, 329, 21, ""motorcycle"", 0.59]]"
+img_0041,CLEAR,8.36080001317896,,,,,,no near object in the walking corridor,[]
+img_0042,CLEAR,31.103900022571906,,,,,,no near object in the walking corridor,[]
+img_0043,CLEAR,8.614300022600219,,,,,,no near object in the walking corridor,[]
+img_0044,VEER_LEFT,30.01270000822842,,,,,,potted plant ahead; more free space on the left,"[[123, 383, 164, 438, ""bicycle"", 0.41], [138, 142, 447, 448, ""potted plant"", 0.31]]"
+img_0045,CLEAR,9.637200011638924,,,,,,no near object in the walking corridor,[]
+img_0046,CLEAR,31.169199995929375,,,,,,no near object in the walking corridor,"[[262, 208, 314, 223, ""bench"", 0.76], [465, 169, 480, 218, ""person"", 0.68], [443, 227, 503, 254, ""bench"", 0.61], [434, 165, 449, 218, ""person"", 0.59], [402, 220, 449, 237, ""bench"", 0.42], [300, 224, 343, 247, ""bench"", 0.4]]"
+img_0047,CLEAR,11.301499995170161,,,,,,no near object in the walking corridor,[]
+img_0048,CLEAR,7.158799999160692,,,,,,no near object in the walking corridor,[]
+img_0049,CLEAR,7.371599989710376,,,,,,no near object in the walking corridor,[]
+img_0050,CLEAR,8.68799997260794,,,,,,no near object in the walking corridor,[]
+img_0051,CLEAR,27.049099997384474,,,,,,no near object in the walking corridor,"[[199, 40, 229, 85, ""bicycle"", 0.63]]"
+img_0052,CLEAR,7.339699979638681,,,,,,no near object in the walking corridor,[]
+img_0053,CLEAR,7.50289999996312,,,,,,no near object in the walking corridor,"[[563, 557, 640, 607, ""boat"", 0.33]]"
+img_0054,CLEAR,6.64199999300763,,,,,,no near object in the walking corridor,[]
+img_0055,CLEAR,8.453100017504767,,,,,,no near object in the walking corridor,[]
+img_0056,CLEAR,6.429300003219396,,,,,,no near object in the walking corridor,[]
+img_0057,CLEAR,13.009599992074072,,,,,,no near object in the walking corridor,[]
+img_0058,VEER_RIGHT,9.216200007358566,,,,,,train ahead; more free space on the right,"[[177, 331, 385, 434, ""train"", 0.33], [489, 447, 640, 549, ""train"", 0.3]]"
+img_0059,CLEAR,6.603300018468872,,,,,,no near object in the walking corridor,[]
+img_0060,CLEAR,6.710100016789511,,,,,,no near object in the walking corridor,[]
+img_0061,CLEAR,8.318100008182228,,,,,,no near object in the walking corridor,[]
+img_0062,CLEAR,6.815700005972758,,,,,,no near object in the walking corridor,[]
+img_0063,CLEAR,6.975099997362122,,,,,,no near object in the walking corridor,[]
+img_0064,STOP,7.094100001268089,,,,,,train fills the view (very close),"[[0, 1, 626, 539, ""train"", 0.43]]"
+img_0065,VEER_RIGHT,8.082600019406527,,,,,,bird ahead; more free space on the right,"[[131, 1, 386, 264, ""bird"", 0.27]]"
+img_0066,CLEAR,6.1160000041127205,,,,,,no near object in the walking corridor,[]
+img_0067,CLEAR,7.85250001354143,,,,,,no near object in the walking corridor,[]
+img_0068,CLEAR,7.4813999817706645,,,,,,no near object in the walking corridor,[]
+img_0069,CLEAR,5.801599996630102,,,,,,no near object in the walking corridor,[]
+img_0070,CLEAR,23.413199989590794,,,,,,no near object in the walking corridor,[]
+img_0071,STOP,14.616599975852296,,,,,,obstacles span the whole path,"[[0, 172, 632, 401, ""train"", 0.41], [492, 117, 517, 128, ""car"", 0.26]]"
+img_0072,CLEAR,7.039699994493276,,,,,,no near object in the walking corridor,[]
+img_0073,VEER_RIGHT,7.800499995937571,,,,,,suitcase ahead; more free space on the right,"[[258, 159, 361, 366, ""fire hydrant"", 0.58], [2, 593, 285, 640, ""suitcase"", 0.43]]"
+img_0074,CLEAR,6.383200001437217,,,,,,no near object in the walking corridor,[]
+img_0075,CLEAR,7.109500002115965,,,,,,no near object in the walking corridor,[]
+img_0076,CLEAR,6.135000003268942,,,,,,no near object in the walking corridor,[]
+img_0077,CLEAR,7.490199990570545,,,,,,no near object in the walking corridor,[]
+img_0078,CLEAR,10.51339998957701,,,,,,no near object in the walking corridor,"[[0, 545, 11, 574, ""bench"", 0.28]]"
+img_0079,CLEAR,26.70729998499155,,,,,,no near object in the walking corridor,[]
+img_0080,STOP,13.347200001589954,,,,,,obstacles span the whole path,"[[9, 337, 638, 434, ""bench"", 0.29]]"
+img_0081,CLEAR,9.371299995109439,,,,,,no near object in the walking corridor,[]
+img_0082,CLEAR,8.085899986326694,,,,,,no near object in the walking corridor,"[[33, 65, 120, 193, ""truck"", 0.4]]"
+img_0083,CLEAR,8.666199981234968,,,,,,no near object in the walking corridor,[]
+img_0084,CLEAR,6.9358000182546675,,,,,,no near object in the walking corridor,"[[242, 30, 252, 54, ""person"", 0.56], [235, 33, 245, 57, ""person"", 0.4]]"
+img_0085,CLEAR,10.078699997393414,,,,,,no near object in the walking corridor,[]
+img_0086,CLEAR,6.600900000194088,,,,,,no near object in the walking corridor,[]
+img_0087,CLEAR,7.030499982647598,,,,,,no near object in the walking corridor,[]
+img_0088,VEER_RIGHT,9.603399987099692,,,,,,truck ahead; more free space on the right,"[[0, 231, 301, 416, ""truck"", 0.56]]"
+img_0089,VEER_LEFT,10.495099995750934,,,,,,car ahead; more free space on the left,"[[344, 388, 409, 423, ""car"", 0.78]]"
+img_0090,CLEAR,6.342599983327091,,,,,,no near object in the walking corridor,[]
+img_0091,CLEAR,31.542399985482916,,,,,,no near object in the walking corridor,[]
+img_0092,CLEAR,9.098700014874339,,,,,,no near object in the walking corridor,[]
+img_0093,CLEAR,6.035099999280646,,,,,,no near object in the walking corridor,[]
+img_0094,CLEAR,11.63349999114871,,,,,,no near object in the walking corridor,"[[172, 71, 332, 184, ""car"", 0.57], [32, 19, 176, 185, ""car"", 0.55], [216, 133, 234, 184, ""person"", 0.36], [0, 118, 19, 157, ""car"", 0.3]]"
+img_0095,VEER_LEFT,31.508399988524616,,,,,,potted plant ahead; more free space on the left,"[[143, 271, 254, 434, ""potted plant"", 0.51], [630, 328, 859, 731, ""potted plant"", 0.4], [867, 407, 908, 465, ""chair"", 0.29]]"
+img_0096,CLEAR,8.627600007457659,,,,,,no near object in the walking corridor,"[[64, 34, 155, 132, ""stop sign"", 0.92], [22, 249, 95, 284, ""car"", 0.74]]"
+img_0097,VEER_RIGHT,7.209300005342811,,,,,,truck ahead; more free space on the right,"[[1, 0, 363, 249, ""truck"", 0.74]]"
+img_0098,CLEAR,11.869000009028241,,,,,,no near object in the walking corridor,[]
+img_0099,CLEAR,15.328099980251864,,,,,,no near object in the walking corridor,[]

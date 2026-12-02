@@ -1,0 +1,10 @@
+{
+  "vlm_json_hi": {
+    "peak_vram_gb": 8.05,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  },
+  "vlm_json_lo": {
+    "peak_vram_gb": 7.77,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  }
+}
