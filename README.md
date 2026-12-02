@@ -1,6 +1,6 @@
 # StepSense-VLM — a generative vision-language cue planner for a wearable navigation aid
 
-**ECE 649 Generative AI · Fall 2026 · Final project · Team of 1: Matthew Lopez (mjl364@miami.edu)**
+**ECE 596/649 Generative AI · Fall 2026 · Final project · Team of 1: Matthew Lopez (mjl364@miami.edu)**
 
 StepSense (my ECE 481 senior-design project) is a wearable for blind and
 visually impaired pedestrians. A chest camera looks ahead, a Raspberry Pi 4 picks **one** navigation cue, and two
