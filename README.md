@@ -2,10 +2,8 @@
 
 **ECE 596/649 Generative AI · Fall 2026 · Final project · Team of 1: Matthew Lopez (mjl364@miami.edu)**
 
-StepSense (my ECE 481 senior-design project) is a wearable for blind and
-visually impaired pedestrians. A chest camera looks ahead, a Raspberry Pi 4 picks **one** navigation cue, and two
-ankle bands vibrate: left band = veer left, right band = veer right, both twice = stop, both long = hazard
-(stairs, curb, hole). The team's planned pipeline is a **YOLO detector + hand-written if/then rules**.
+StepSense is a wearable for blind and visually impaired pedestrians. A chest camera looks ahead, a Raspberry Pi 4 picks **one** navigation cue, and two
+ankle bands vibrate: left band = veer left, right band = veer right, both twice = stop, both long = hazard (stairs, curb, hole). My senior-design team's planned pipeline for StepSense is a **YOLO detector + hand-written if/then rules**.
 
 **Question this project answers:** can a *generative* vision-language model (VLM) replace the hand rules and
 produce the cue directly from the image, and how does it compare in accuracy, safety and speed?
